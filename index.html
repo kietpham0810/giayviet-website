@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GiayViet - Chất Lượng Cao</title>
+    <style>
+        /* CSS Reset cơ bản */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #0d0d0d; color: #ffffff; line-height: 1.6; }
+        
+        /* HEADER */
+        header { display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background-color: #121212; border-bottom: 1px solid #333; position: sticky; top: 0; z-index: 100; }
+        .logo { color: #ff6b00; font-size: 28px; font-weight: bold; text-decoration: none; }
+        .nav-links { display: flex; gap: 30px; }
+        .nav-links a { color: #cccccc; text-decoration: none; font-weight: 500; font-size: 14px; transition: color 0.3s; }
+        .nav-links a:hover { color: #ff6b00; }
+
+        /* HERO SECTION */
+        .hero { display: flex; align-items: center; justify-content: space-between; padding: 80px 40px; background: linear-gradient(180deg, #121212 0%, #0d0d0d 100%); }
+        .hero-content { max-width: 45%; }
+        .hero-title { font-size: 50px; font-weight: 800; line-height: 1.2; margin-bottom: 20px; }
+        .highlight { color: #ff6b00; }
+        .hero-desc { color: #aaa; font-size: 16px; margin-bottom: 30px; line-height: 1.5; }
+        .btn-primary { background-color: #ff6b00; color: #000; padding: 12px 30px; border: none; border-radius: 6px; font-size: 16px; font-weight: bold; cursor: pointer; transition: background 0.3s; }
+        .btn-primary:hover { background-color: #e65c00; }
+        .hero-image-box { background-color: #1a1a1a; width: 45%; height: 300px; display: flex; justify-content: center; align-items: center; border-radius: 12px; border: 1px solid #333; }
+        .hero-image-box h2 { font-size: 50px; color: #ffffff; letter-spacing: 2px; }
+
+        /* PRODUCT GRID */
+        .products-section { padding: 60px 40px; max-width: 1200px; margin: 0 auto; }
+        .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        
+        /* PRODUCT CARD */
+        .card { background-color: #1e1e1e; border: 1px solid #333; border-radius: 12px; padding: 20px; transition: border-color 0.3s; }
+        .card:hover { border-color: #ff6b00; }
+        .card-img-wrapper { background-color: #2a2a2a; height: 230px; border-radius: 8px; overflow: hidden; margin-bottom: 20px; display: flex; justify-content: center; align-items: center; }
+        .card-img-wrapper img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+        .card:hover .card-img-wrapper img { transform: scale(1.1); }
+        .card-title { font-size: 18px; font-weight: bold; margin-bottom: 5px; }
+        .card-category { color: #888; font-size: 13px; margin-bottom: 15px; }
+        .card-price { color: #ff6b00; font-size: 20px; font-weight: bold; margin-bottom: 20px; }
+        .btn-block { width: 100%; background-color: #ff6b00; color: #000; border: none; padding: 12px; font-size: 15px; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.3s; }
+        .btn-block:hover { background-color: #e65c00; }
+
+        /* FOOTER */
+        footer { border-top: 1px solid #333; padding: 40px; margin-top: 40px; display: flex; justify-content: space-between; color: #888; font-size: 13px; }
+        .footer-col h3 { color: #fff; font-size: 16px; margin-bottom: 10px; }
+        .footer-col p { line-height: 1.6; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">GiayViet</a>
+        <nav class="nav-links">
+            <a href="#">Sản phẩm</a>
+            <a href="#">Giới thiệu</a>
+            <a href="#">Liên hệ</a>
+        </nav>
+        <div style="cursor: pointer;">🛒</div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Giày Thể Thao <br><span class="highlight">Chất Lượng Cao</span></h1>
+            <p class="hero-desc">Khám phá bộ sưu tập giày thể thao hiện đại với thiết kế tinh tế và chất lượng vượt trội.</p>
+            <button class="btn-primary">Mua Ngay</button>
+        </div>
+        <div class="hero-image-box">
+            <h2>Sneaker</h2>
+        </div>
+    </section>
+
+    <section class="products-section">
+        <div class="grid">
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&q=80&w=500" alt="Air Sport Pro">
+                </div>
+                <h3 class="card-title">Air Sport Pro</h3>
+                <p class="card-category">Giày chạy bộ cao cấp</p>
+                <div class="card-price">750,000 VND</div>
+                <button class="btn-block">Thêm Vào Giỏ</button>
+            </div>
+
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&q=80&w=500" alt="Runfalcon 5">
+                </div>
+                <h3 class="card-title">Runfalcon 5 Running Shoes</h3>
+                <p class="card-category">Giày thời trang đường phố</p>
+                <div class="card-price">650,000 VND</div>
+                <button class="btn-block">Thêm Vào Giỏ</button>
+            </div>
+
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&q=80&w=500" alt="Supernova Stride">
+                </div>
+                <h3 class="card-title">Supernova Stride Running Shoes</h3>
+                <p class="card-category">Giày tập luyện đa năng</p>
+                <div class="card-price">850,000 VND</div>
+                <button class="btn-block">Thêm Vào Giỏ</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-col">
+            <h3>GiayViet</h3>
+            <p>Giày thể thao chất lượng cao<br>cho mọi phong cách sống.</p>
+        </div>
+        <div class="footer-col">
+            <h3>Liên Kết</h3>
+            <p>Sản phẩm<br>Giới thiệu<br>Liên hệ</p>
+        </div>
+        <div class="footer-col">
+            <h3>Theo Dõi</h3>
+            <p>Facebook<br>Twitter</p>
+        </div>
+    </footer>
+
+</body>
+</html>
